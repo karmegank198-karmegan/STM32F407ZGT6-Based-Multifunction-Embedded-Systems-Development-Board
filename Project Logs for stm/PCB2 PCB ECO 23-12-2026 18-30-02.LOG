@@ -1,0 +1,103 @@
+Removed Member From Class: ClassName=Sheet2 Member=C40
+Removed Member From Class: ClassName=Sheet2 Member=C41
+Removed Member From Class: ClassName=Sheet2 Member=C42
+Removed Member From Class: ClassName=Sheet2 Member=C43
+Removed Member From Class: ClassName=Sheet2 Member=C44
+Removed Member From Class: ClassName=Sheet2 Member=C45
+Removed Member From Class: ClassName=Sheet2 Member=C46
+Removed Member From Class: ClassName=Sheet2 Member=C47
+Removed Member From Class: ClassName=Sheet2 Member=C48
+Removed Member From Class: ClassName=Sheet2 Member=C49
+Removed Member From Class: ClassName=Sheet2 Member=C50
+Removed Member From Class: ClassName=Sheet2 Member=C51
+Removed Member From Class: ClassName=Sheet2 Member=J23
+Removed Member From Class: ClassName=Sheet2 Member=J24
+Removed Member From Class: ClassName=Sheet2 Member=J25
+Removed Member From Class: ClassName=Sheet2 Member=J28
+Removed Member From Class: ClassName=Sheet2 Member=J29
+Change Component Designator: OldDesignator=C1 NewDesignator=C28
+Change Component Designator: OldDesignator=C2 NewDesignator=C29
+Change Component Designator: OldDesignator=C3 NewDesignator=C30
+Change Component Designator: OldDesignator=C4 NewDesignator=C31
+Change Component Designator: OldDesignator=C5 NewDesignator=C32
+Change Component Designator: OldDesignator=C6 NewDesignator=C33
+Change Component Designator: OldDesignator=C7 NewDesignator=C34
+Change Component Designator: OldDesignator=C8 NewDesignator=C35
+Change Component Designator: OldDesignator=C9 NewDesignator=C36
+Change Component Designator: OldDesignator=C10 NewDesignator=C37
+Change Component Designator: OldDesignator=C11 NewDesignator=C38
+Change Component Designator: OldDesignator=C12 NewDesignator=C39
+Change Component Designator: OldDesignator=C40 NewDesignator=C1
+Change Component Designator: OldDesignator=C41 NewDesignator=C2
+Change Component Designator: OldDesignator=C42 NewDesignator=C3
+Change Component Designator: OldDesignator=C43 NewDesignator=C4
+Change Component Designator: OldDesignator=C44 NewDesignator=C5
+Change Component Designator: OldDesignator=C45 NewDesignator=C6
+Change Component Designator: OldDesignator=C46 NewDesignator=C7
+Change Component Designator: OldDesignator=C47 NewDesignator=C8
+Change Component Designator: OldDesignator=C48 NewDesignator=C9
+Change Component Designator: OldDesignator=C49 NewDesignator=C10
+Change Component Designator: OldDesignator=C50 NewDesignator=C11
+Change Component Designator: OldDesignator=C51 NewDesignator=C12
+Change Component Designator: OldDesignator=C52 NewDesignator=C13
+Change Component Designator: OldDesignator=C53 NewDesignator=C14
+Change Component Designator: OldDesignator=C54 NewDesignator=C15
+Change Component Designator: OldDesignator=C55 NewDesignator=C16
+Change Component Designator: OldDesignator=C56 NewDesignator=C17
+Change Component Designator: OldDesignator=C57 NewDesignator=C18
+Change Component Designator: OldDesignator=C58 NewDesignator=C19
+Change Component Designator: OldDesignator=C59 NewDesignator=C20
+Change Component Designator: OldDesignator=C60 NewDesignator=C21
+Change Component Designator: OldDesignator=C61 NewDesignator=C22
+Change Component Designator: OldDesignator=C62 NewDesignator=C23
+Change Component Designator: OldDesignator=C63 NewDesignator=C24
+Change Component Designator: OldDesignator=C64 NewDesignator=C25
+Change Component Designator: OldDesignator=C65 NewDesignator=C26
+Change Component Designator: OldDesignator=C66 NewDesignator=C27
+Change Component Designator: OldDesignator=D1 NewDesignator=D2
+Change Component Designator: OldDesignator=D2 NewDesignator=D1
+Change Component Designator: OldDesignator=E2 NewDesignator=E1
+Change Component Designator: OldDesignator=J1 NewDesignator=J21
+Change Component Designator: OldDesignator=J2 NewDesignator=J22
+Change Component Designator: OldDesignator=J3 NewDesignator=J4
+Change Component Designator: OldDesignator=J4 NewDesignator=J5
+Change Component Designator: OldDesignator=J5 NewDesignator=J18
+Change Component Designator: OldDesignator=J6 NewDesignator=J19
+Change Component Designator: OldDesignator=J7 NewDesignator=J20
+Change Component Designator: OldDesignator=J23 NewDesignator=J1
+Change Component Designator: OldDesignator=J24 NewDesignator=J2
+Change Component Designator: OldDesignator=J25 NewDesignator=J3
+Change Component Designator: OldDesignator=J28 NewDesignator=J6
+Change Component Designator: OldDesignator=J29 NewDesignator=J7
+Change Component Designator: OldDesignator=J30 NewDesignator=J8
+Change Component Designator: OldDesignator=J31 NewDesignator=J9
+Change Component Designator: OldDesignator=J32 NewDesignator=J10
+Change Component Designator: OldDesignator=J33 NewDesignator=J11
+Change Component Designator: OldDesignator=J34 NewDesignator=J12
+Change Component Designator: OldDesignator=J35 NewDesignator=J13
+Change Component Designator: OldDesignator=J36 NewDesignator=J14
+Change Component Designator: OldDesignator=J37 NewDesignator=J15
+Change Component Designator: OldDesignator=J38 NewDesignator=J16
+Change Component Designator: OldDesignator=J39 NewDesignator=J17
+Change Component Designator: OldDesignator=RT2 NewDesignator=RT1
+Change Component Designator: OldDesignator=TP4 NewDesignator=TP1
+Change Component Designator: OldDesignator=TP5 NewDesignator=TP2
+Change Component Designator: OldDesignator=TP6 NewDesignator=TP3
+Change Net Name : Old Net Name=NetD1_A New Net Name=NetD2_A
+Added Member To Class: ClassName=Sheet2 Member=Component C28 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C29 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C30 GRM155D80G225ME95D
+Added Member To Class: ClassName=Sheet2 Member=Component C31 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C32 22uf
+Added Member To Class: ClassName=Sheet2 Member=Component C33 22uf
+Added Member To Class: ClassName=Sheet2 Member=Component C34 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C35 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C36 22uf
+Added Member To Class: ClassName=Sheet2 Member=Component C37 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C38 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C39 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component J18 B4B-XH-A
+Added Member To Class: ClassName=Sheet2 Member=Component J19 B4B-XH-A
+Added Member To Class: ClassName=Sheet2 Member=Component J20 B4B-XH-A
+Added Member To Class: ClassName=Sheet2 Member=Component J21 USB4105-GF-A-060
+Added Member To Class: ClassName=Sheet2 Member=Component J22 NRPN031PAEN-RC

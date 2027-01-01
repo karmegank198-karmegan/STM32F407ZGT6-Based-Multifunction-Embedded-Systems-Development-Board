@@ -1,0 +1,123 @@
+Change Component Footprint: Designator=J7 Old Footprint=FP-S4B-XH-A-1_LF_SN-MFG New Footprint=FP-TSW-104-22-G-S-MFG
+Change Component Footprint: Designator=J8 Old Footprint=FP-S4B-XH-A-1_LF_SN-MFG New Footprint=FP-TSW-104-22-G-S-MFG
+Change Component Footprint: Designator=J16 Old Footprint=FP-S4B-XH-A-1_LF_SN-MFG New Footprint=FP-TSW-104-22-G-S-MFG
+Change Component Footprint: Designator=J17 Old Footprint=FP-S4B-XH-A-1_LF_SN-MFG New Footprint=FP-TSW-104-22-G-S-MFG
+Change Component Footprint: Designator=J18 Old Footprint=FP-S4B-XH-A-1_LF_SN-MFG New Footprint=FP-TSW-104-22-G-S-MFG
+Change Component Comment : Designator=J7 Old Comment=S4B-XH-A-1(LF)(SN) New Comment=TSW-104-22-G-S
+Change Component Comment : Designator=J8 Old Comment=S4B-XH-A-1(LF)(SN) New Comment=TSW-104-22-G-S
+Change Component Comment : Designator=J16 Old Comment=S4B-XH-A-1(LF)(SN) New Comment=TSW-104-22-G-S
+Change Component Comment : Designator=J17 Old Comment=S4B-XH-A-1(LF)(SN) New Comment=TSW-104-22-G-S
+Change Component Comment : Designator=J18 Old Comment=S4B-XH-A-1(LF)(SN) New Comment=TSW-104-22-G-S
+Change Managed Component Library Link : Designator=J7 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=6C8EB6F9-B279-416A-92C0-9FD0512B3B31 New ItemGUID=19FAC627-4042-48A1-A203-4293CA89D07E Old RevisionGUID=C2739542-F955-475A-AD5B-44CE968D237C New RevisionGUID=031AECA5-74D2-47F4-9DD1-9A80D471C39F
+Change Managed Component Library Link : Designator=J8 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=6C8EB6F9-B279-416A-92C0-9FD0512B3B31 New ItemGUID=19FAC627-4042-48A1-A203-4293CA89D07E Old RevisionGUID=C2739542-F955-475A-AD5B-44CE968D237C New RevisionGUID=031AECA5-74D2-47F4-9DD1-9A80D471C39F
+Change Managed Component Library Link : Designator=J16 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=6C8EB6F9-B279-416A-92C0-9FD0512B3B31 New ItemGUID=19FAC627-4042-48A1-A203-4293CA89D07E Old RevisionGUID=C2739542-F955-475A-AD5B-44CE968D237C New RevisionGUID=031AECA5-74D2-47F4-9DD1-9A80D471C39F
+Change Managed Component Library Link : Designator=J17 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=6C8EB6F9-B279-416A-92C0-9FD0512B3B31 New ItemGUID=19FAC627-4042-48A1-A203-4293CA89D07E Old RevisionGUID=C2739542-F955-475A-AD5B-44CE968D237C New RevisionGUID=031AECA5-74D2-47F4-9DD1-9A80D471C39F
+Change Managed Component Library Link : Designator=J18 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=6C8EB6F9-B279-416A-92C0-9FD0512B3B31 New ItemGUID=19FAC627-4042-48A1-A203-4293CA89D07E Old RevisionGUID=C2739542-F955-475A-AD5B-44CE968D237C New RevisionGUID=031AECA5-74D2-47F4-9DD1-9A80D471C39F
+Change component parameters: Designator = "J7" ("J7"); Footprint = "FP-S4B-XH-A-1_LF_SN-MFG"; UniqueID = "\VGTNTCSJ" ("\VGTNTCSJ")
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "Bronze"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Plating"; Value = "Gold"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Gender"; Value = "Male"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Contacts"; Value = "4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pitch"; Value = "2.54mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "No SVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J8" ("J8"); Footprint = "FP-S4B-XH-A-1_LF_SN-MFG"; UniqueID = "\RNBFBIES" ("\RNBFBIES")
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "Bronze"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Plating"; Value = "Gold"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Gender"; Value = "Male"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Contacts"; Value = "4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pitch"; Value = "2.54mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "No SVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J16" ("J16"); Footprint = "FP-S4B-XH-A-1_LF_SN-MFG"; UniqueID = "\QHOJYYRY" ("\QHOJYYRY")
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "Bronze"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Plating"; Value = "Gold"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Gender"; Value = "Male"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Contacts"; Value = "4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pitch"; Value = "2.54mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "No SVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J17" ("J17"); Footprint = "FP-S4B-XH-A-1_LF_SN-MFG"; UniqueID = "\ZWSPULYP" ("\ZWSPULYP")
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "Bronze"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Plating"; Value = "Gold"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Gender"; Value = "Male"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Contacts"; Value = "4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pitch"; Value = "2.54mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "No SVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J18" ("J18"); Footprint = "FP-S4B-XH-A-1_LF_SN-MFG"; UniqueID = "\WRHZEFMJ" ("\WRHZEFMJ")
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "Bronze"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Plating"; Value = "Gold"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Gender"; Value = "Male"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Contacts"; Value = "4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pitch"; Value = "2.54mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "No SVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add Pin To Net: Unknown Pin: Pin C5-1
+Add Pin To Net: Unknown Pin: Pin C5-2
+Add Pin To Net: Unknown Pin: Pin C6-1
+Add Pin To Net: Unknown Pin: Pin C6-2
+Add Pin To Net: Unknown Pin: Pin C9-1
+Add Pin To Net: Unknown Pin: Pin C9-2
+Add Pin To Net: Unknown Pin: Pin C11-1
+Add Pin To Net: Unknown Pin: Pin C11-2
+Add Pin To Net: Unknown Pin: Pin C20-1
+Add Pin To Net: Unknown Pin: Pin C20-2
+Add Pin To Net: Unknown Pin: Pin C21-1
+Add Pin To Net: Unknown Pin: Pin C21-2
+Add Pin To Net: Unknown Pin: Pin C22-1
+Add Pin To Net: Unknown Pin: Pin C22-2
+Add Pin To Net: Unknown Pin: Pin C23-1
+Add Pin To Net: Unknown Pin: Pin C23-2
+Add Pin To Net: Unknown Pin: Pin C24-1
+Add Pin To Net: Unknown Pin: Pin C24-2
+Add Pin To Net: Unknown Pin: Pin C25-1
+Add Pin To Net: Unknown Pin: Pin C25-2
+Add Pin To Net: Unknown Pin: Pin C36-1
+Add Pin To Net: Unknown Pin: Pin C36-2
+Add Pin To Net: Unknown Pin: Pin C38-1
+Add Pin To Net: Unknown Pin: Pin C38-2
+Add Class Member: Failed to add class member : Component C5 22UF
+Add Class Member: Failed to add class member : Component C6 22UF
+Add Class Member: Failed to add class member : Component C9 22UF
+Add Class Member: Failed to add class member : Component C11 10UF
+Add Class Member: Failed to add class member : Component C20 2.2UF
+Add Class Member: Failed to add class member : Component C21 2.2UF
+Add Class Member: Failed to add class member : Component C22 18PF
+Add Class Member: Failed to add class member : Component C23 18PF
+Add Class Member: Failed to add class member : Component C24 6.2PF
+Add Class Member: Failed to add class member : Component C25 6.2PF
+Add Class Member: Failed to add class member : Component C36 1UF
+Add Class Member: Failed to add class member : Component C38 1UF

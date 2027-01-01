@@ -1,0 +1,98 @@
+Change Component Footprint: Designator=J7 Old Footprint=FP-TSW-104-22-G-S-MFG New Footprint=JST_B4B-XH-A
+Change Component Footprint: Designator=J8 Old Footprint=FP-TSW-104-22-G-S-MFG New Footprint=JST_B4B-XH-A
+Change Component Footprint: Designator=J16 Old Footprint=FP-TSW-104-22-G-S-MFG New Footprint=JST_B4B-XH-A
+Change Component Footprint: Designator=J17 Old Footprint=FP-TSW-104-22-G-S-MFG New Footprint=JST_B4B-XH-A
+Change Component Footprint: Designator=J18 Old Footprint=FP-TSW-104-22-G-S-MFG New Footprint=JST_B4B-XH-A
+Change Component Comment : Designator=J7 Old Comment=TSW-104-22-G-S New Comment=B4B-XH-A
+Change Component Comment : Designator=J8 Old Comment=TSW-104-22-G-S New Comment=B4B-XH-A
+Change Component Comment : Designator=J16 Old Comment=TSW-104-22-G-S New Comment=B4B-XH-A
+Change Component Comment : Designator=J17 Old Comment=TSW-104-22-G-S New Comment=B4B-XH-A
+Change Component Comment : Designator=J18 Old Comment=TSW-104-22-G-S New Comment=B4B-XH-A
+Change Managed Component Library Link : Designator=J7 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=19FAC627-4042-48A1-A203-4293CA89D07E New ItemGUID= Old RevisionGUID=031AECA5-74D2-47F4-9DD1-9A80D471C39F New RevisionGUID=
+Change Managed Component Library Link : Designator=J8 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=19FAC627-4042-48A1-A203-4293CA89D07E New ItemGUID= Old RevisionGUID=031AECA5-74D2-47F4-9DD1-9A80D471C39F New RevisionGUID=
+Change Managed Component Library Link : Designator=J16 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=19FAC627-4042-48A1-A203-4293CA89D07E New ItemGUID= Old RevisionGUID=031AECA5-74D2-47F4-9DD1-9A80D471C39F New RevisionGUID=
+Change Managed Component Library Link : Designator=J17 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=19FAC627-4042-48A1-A203-4293CA89D07E New ItemGUID= Old RevisionGUID=031AECA5-74D2-47F4-9DD1-9A80D471C39F New RevisionGUID=
+Change Managed Component Library Link : Designator=J18 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=19FAC627-4042-48A1-A203-4293CA89D07E New ItemGUID= Old RevisionGUID=031AECA5-74D2-47F4-9DD1-9A80D471C39F New RevisionGUID=
+Change component parameters: Designator = "J7" ("J7"); Footprint = "FP-TSW-104-22-G-S-MFG"; UniqueID = "\ZEDPBPXE" ("\ZEDPBPXE")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B4B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J8" ("J8"); Footprint = "FP-TSW-104-22-G-S-MFG"; UniqueID = "\FCVNVNFA" ("\FCVNVNFA")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B4B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J16" ("J16"); Footprint = "FP-TSW-104-22-G-S-MFG"; UniqueID = "\HIBYJPFL" ("\HIBYJPFL")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B4B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J17" ("J17"); Footprint = "FP-TSW-104-22-G-S-MFG"; UniqueID = "\MIHMVRKV" ("\MIHMVRKV")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B4B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J18" ("J18"); Footprint = "FP-TSW-104-22-G-S-MFG"; UniqueID = "\QLYJYTQO" ("\QLYJYTQO")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B4B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add component: Footprint Not Found CAPC1608X90N
+Add Pin To Net: Unknown Pin: Pin C5-1
+Add Pin To Net: Unknown Pin: Pin C5-2
+Add Pin To Net: Unknown Pin: Pin C6-1
+Add Pin To Net: Unknown Pin: Pin C6-2
+Add Pin To Net: Unknown Pin: Pin C9-1
+Add Pin To Net: Unknown Pin: Pin C9-2
+Add Pin To Net: Unknown Pin: Pin C11-1
+Add Pin To Net: Unknown Pin: Pin C11-2
+Add Pin To Net: Unknown Pin: Pin C20-1
+Add Pin To Net: Unknown Pin: Pin C20-2
+Add Pin To Net: Unknown Pin: Pin C21-1
+Add Pin To Net: Unknown Pin: Pin C21-2
+Add Pin To Net: Unknown Pin: Pin C22-1
+Add Pin To Net: Unknown Pin: Pin C22-2
+Add Pin To Net: Unknown Pin: Pin C23-1
+Add Pin To Net: Unknown Pin: Pin C23-2
+Add Pin To Net: Unknown Pin: Pin C24-1
+Add Pin To Net: Unknown Pin: Pin C24-2
+Add Pin To Net: Unknown Pin: Pin C25-1
+Add Pin To Net: Unknown Pin: Pin C25-2
+Add Pin To Net: Unknown Pin: Pin C36-1
+Add Pin To Net: Unknown Pin: Pin C36-2
+Add Pin To Net: Unknown Pin: Pin C38-1
+Add Pin To Net: Unknown Pin: Pin C38-2
+Add Class Member: Failed to add class member : Component C5 22UF
+Add Class Member: Failed to add class member : Component C6 22UF
+Add Class Member: Failed to add class member : Component C9 22UF
+Add Class Member: Failed to add class member : Component C11 10UF
+Add Class Member: Failed to add class member : Component C20 2.2UF
+Add Class Member: Failed to add class member : Component C21 2.2UF
+Add Class Member: Failed to add class member : Component C22 18PF
+Add Class Member: Failed to add class member : Component C23 18PF
+Add Class Member: Failed to add class member : Component C24 6.2PF
+Add Class Member: Failed to add class member : Component C25 6.2PF
+Add Class Member: Failed to add class member : Component C36 1UF
+Add Class Member: Failed to add class member : Component C38 1UF

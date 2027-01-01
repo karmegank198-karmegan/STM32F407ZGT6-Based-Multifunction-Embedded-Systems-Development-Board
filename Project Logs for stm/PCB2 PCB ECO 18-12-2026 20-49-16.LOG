@@ -1,0 +1,144 @@
+Removed Pin From Net: NetName=+3V3 Pin=C26-1
+Removed Pin From Net: NetName=+3V3 Pin=C27-1
+Removed Pin From Net: NetName=VREF+ Pin=C37-1
+Change Component Comment : Designator=C26 Old Comment=100nf New Comment=6.2pf
+Change Component Comment : Designator=C27 Old Comment=100nf New Comment=6.2pf
+Added Component: Designator=C5(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C6(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C9(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C11(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C20(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C21(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C22(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C23(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C24(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C25(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C36(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C38(CAPC3225X140N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=CH_X1 Pin=C5-1
+Added Pin To Net: NetName=GND Pin=C5-2
+Added Pin To Net: NetName=CH_X0 Pin=C6-1
+Added Pin To Net: NetName=GND Pin=C6-2
+Added Pin To Net: NetName=+3V3 Pin=C9-1
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=+5V Pin=C11-1
+Added Pin To Net: NetName=GND Pin=C11-2
+Added Pin To Net: NetName=VCAP1 Pin=C20-1
+Added Pin To Net: NetName=GND Pin=C20-2
+Added Pin To Net: NetName=VCAP2 Pin=C21-1
+Added Pin To Net: NetName=GND Pin=C21-2
+Added Pin To Net: NetName=VREF+ Pin=C22-1
+Added Pin To Net: NetName=GND Pin=C22-2
+Added Pin To Net: NetName=VREF+ Pin=C23-1
+Added Pin To Net: NetName=GND Pin=C23-2
+Added Pin To Net: NetName=HSE_IN Pin=C24-1
+Added Pin To Net: NetName=GND Pin=C24-2
+Added Pin To Net: NetName=HSE_OUT Pin=C25-1
+Added Pin To Net: NetName=GND Pin=C25-2
+Added Pin To Net: NetName=LSE_IN Pin=C26-1
+Added Pin To Net: NetName=LSE_OUT Pin=C27-1
+Added Pin To Net: NetName=+3V3 Pin=C36-1
+Added Pin To Net: NetName=GND Pin=C36-2
+Added Pin To Net: NetName=+3V3 Pin=C37-1
+Added Pin To Net: NetName=VDDA Pin=C38-1
+Added Pin To Net: NetName=GND Pin=C38-2
+Added Member To Class: ClassName=Sheet2 Member=Component C5 22uf
+Added Member To Class: ClassName=Sheet2 Member=Component C6 22uf
+Added Member To Class: ClassName=Sheet2 Member=Component C9 22uf
+Added Member To Class: ClassName=Sheet2 Member=Component C11 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C13 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C14 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C15 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C16 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C17 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C20 2.2uf
+Added Member To Class: ClassName=Sheet3 Member=Component C21 2.2uf
+Added Member To Class: ClassName=Sheet3 Member=Component C22 1uf
+Added Member To Class: ClassName=Sheet3 Member=Component C23 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C24 18pf
+Added Member To Class: ClassName=Sheet3 Member=Component C25 18pf
+Added Member To Class: ClassName=Sheet3 Member=Component C26 6.2pf
+Added Member To Class: ClassName=Sheet3 Member=Component C27 6.2pf
+Added Member To Class: ClassName=Sheet3 Member=Component C28 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C29 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C30 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C31 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C32 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C33 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C34 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C35 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C36 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C37 100nf
+Added Member To Class: ClassName=Sheet3 Member=Component C38 1uf

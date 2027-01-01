@@ -1,0 +1,434 @@
+Removed Pin From Net: NetName=+3V3 Pin=C13-1
+Removed Pin From Net: NetName=GND Pin=C13-2
+Removed Pin From Net: NetName=+3V3 Pin=C14-1
+Removed Pin From Net: NetName=GND Pin=C14-2
+Removed Pin From Net: NetName=HSE_IN Pin=C18-1
+Removed Pin From Net: NetName=HSE_OUT Pin=C18-2
+Removed Pin From Net: NetName=LSE_IN Pin=C19-1
+Removed Pin From Net: NetName=LSE_OUT Pin=C19-2
+Removed Pin From Net: NetName=+5V Pin=J6-1
+Removed Pin From Net: NetName=GND Pin=J6-2
+Removed Pin From Net: NetName=GND Pin=J8-1
+Removed Pin From Net: NetName=+3V3 Pin=J8-2
+Removed Pin From Net: NetName=I2C1_SCL Pin=J8-3
+Removed Pin From Net: NetName=I2C1_SDA Pin=J8-4
+Removed Pin From Net: NetName=PWM0 Pin=J9-1
+Removed Pin From Net: NetName=PWM1 Pin=J9-2
+Removed Pin From Net: NetName=PWM2 Pin=J9-3
+Removed Pin From Net: NetName=PWM3 Pin=J9-4
+Removed Pin From Net: NetName=PWM4 Pin=J9-5
+Removed Pin From Net: NetName=PWM5 Pin=J9-6
+Removed Pin From Net: NetName=PWM6 Pin=J9-7
+Removed Pin From Net: NetName=PWM7 Pin=J9-8
+Removed Pin From Net: NetName=PF3 Pin=J10-1
+Removed Pin From Net: NetName=PF4 Pin=J10-2
+Removed Pin From Net: NetName=PF5 Pin=J10-3
+Removed Pin From Net: NetName=PF6 Pin=J10-4
+Removed Pin From Net: NetName=PF7 Pin=J10-5
+Removed Pin From Net: NetName=PF8 Pin=J10-6
+Removed Pin From Net: NetName=PF9 Pin=J10-7
+Removed Pin From Net: NetName=PF10 Pin=J10-8
+Removed Pin From Net: NetName=PG0 Pin=J11-1
+Removed Pin From Net: NetName=PG1 Pin=J11-2
+Removed Pin From Net: NetName=PG2 Pin=J11-3
+Removed Pin From Net: NetName=PG3 Pin=J11-4
+Removed Pin From Net: NetName=PG4 Pin=J11-5
+Removed Pin From Net: NetName=PG5 Pin=J11-6
+Removed Pin From Net: NetName=PG6 Pin=J11-7
+Removed Pin From Net: NetName=PG7 Pin=J11-8
+Removed Pin From Net: NetName=PE8 Pin=J12-1
+Removed Pin From Net: NetName=PE9 Pin=J12-2
+Removed Pin From Net: NetName=PE10 Pin=J12-3
+Removed Pin From Net: NetName=PE11 Pin=J12-4
+Removed Pin From Net: NetName=PE12 Pin=J12-5
+Removed Pin From Net: NetName=PE13 Pin=J12-6
+Removed Pin From Net: NetName=PE14 Pin=J12-7
+Removed Pin From Net: NetName=PE15 Pin=J12-8
+Removed Pin From Net: NetName=PD8 Pin=J13-1
+Removed Pin From Net: NetName=PD9 Pin=J13-2
+Removed Pin From Net: NetName=PD10 Pin=J13-3
+Removed Pin From Net: NetName=PD11 Pin=J13-4
+Removed Pin From Net: NetName=PD12 Pin=J13-5
+Removed Pin From Net: NetName=PD13 Pin=J13-6
+Removed Pin From Net: NetName=PD14 Pin=J13-7
+Removed Pin From Net: NetName=PD15 Pin=J13-8
+Removed Pin From Net: NetName=PE0 Pin=J14-1
+Removed Pin From Net: NetName=PE1 Pin=J14-2
+Removed Pin From Net: NetName=PE2 Pin=J14-3
+Removed Pin From Net: NetName=PE3 Pin=J14-4
+Removed Pin From Net: NetName=PE4 Pin=J14-5
+Removed Pin From Net: NetName=PE5 Pin=J14-6
+Removed Pin From Net: NetName=PE6 Pin=J14-7
+Removed Pin From Net: NetName=PE7 Pin=J14-8
+Removed Pin From Net: NetName=PA8 Pin=J15-1
+Removed Pin From Net: NetName=PA11 Pin=J15-2
+Removed Pin From Net: NetName=PA12 Pin=J15-3
+Removed Pin From Net: NetName=PB0 Pin=J15-4
+Removed Pin From Net: NetName=PB1 Pin=J15-5
+Removed Pin From Net: NetName=PB4 Pin=J15-6
+Removed Pin From Net: NetName=PB5 Pin=J15-7
+Removed Pin From Net: NetName=PB12 Pin=J15-8
+Removed Pin From Net: NetName=UART_A_TX Pin=J16-1
+Removed Pin From Net: NetName=UART_A_RX Pin=J16-2
+Removed Pin From Net: NetName=GND Pin=J16-3
+Removed Pin From Net: NetName=+3V3 Pin=J16-4
+Removed Pin From Net: NetName=UART_A_TX Pin=J17-1
+Removed Pin From Net: NetName=UART_A_RX Pin=J17-2
+Removed Pin From Net: NetName=GND Pin=J17-3
+Removed Pin From Net: NetName=+3V3 Pin=J17-4
+Removed Pin From Net: NetName=SPI3_NSS Pin=J18-1
+Removed Pin From Net: NetName=SPI3_SCK Pin=J18-2
+Removed Pin From Net: NetName=SPI3_MISO Pin=J18-3
+Removed Pin From Net: NetName=SPI3_MOSI Pin=J18-4
+Removed Pin From Net: NetName=PB13 Pin=J19-1
+Removed Pin From Net: NetName=PC5 Pin=J19-2
+Removed Pin From Net: NetName=PC13 Pin=J19-3
+Removed Pin From Net: NetName=PD0 Pin=J19-4
+Removed Pin From Net: NetName=PD1 Pin=J19-5
+Removed Pin From Net: NetName=PD2 Pin=J19-6
+Removed Pin From Net: NetName=PD3 Pin=J19-7
+Removed Pin From Net: NetName=PD4 Pin=J19-8
+Removed Pin From Net: NetName=PD7 Pin=J20-1
+Removed Pin From Net: NetName=PF0 Pin=J20-2
+Removed Pin From Net: NetName=PF1 Pin=J20-3
+Removed Pin From Net: NetName=PF2 Pin=J20-4
+Removed Pin From Net: NetName=PF11 Pin=J20-5
+Removed Pin From Net: NetName=PF12 Pin=J20-6
+Removed Pin From Net: NetName=PF13 Pin=J20-7
+Removed Pin From Net: NetName=PF14 Pin=J20-8
+Removed Pin From Net: NetName=PF15 Pin=J21-1
+Removed Pin From Net: NetName=PG8 Pin=J21-2
+Removed Pin From Net: NetName=PG9 Pin=J21-3
+Removed Pin From Net: NetName=PG10 Pin=J21-4
+Removed Pin From Net: NetName=PG11 Pin=J21-5
+Removed Pin From Net: NetName=PG12 Pin=J21-6
+Removed Pin From Net: NetName=PG14 Pin=J21-8
+Removed Pin From Net: NetName=PC0 Pin=J23-1
+Removed Pin From Net: NetName=PC1 Pin=J23-2
+Removed Pin From Net: NetName=PC2 Pin=J23-3
+Removed Pin From Net: NetName=PC3 Pin=J23-4
+Removed Pin From Net: NetName=PA0 Pin=J23-5
+Removed Pin From Net: NetName=PA1 Pin=J23-6
+Removed Pin From Net: NetName=PA2 Pin=J23-7
+Removed Pin From Net: NetName=PA3 Pin=J23-8
+Removed Pin From Net: NetName=+3V3 Pin=TP1-TP
+Removed Pin From Net: NetName=+5V Pin=TP3-TP
+Removed Pin From Net: NetName=PWM1 Pin=U1-96
+Removed Pin From Net: NetName=PWM2 Pin=U1-97
+Removed Pin From Net: NetName=PWM3 Pin=U1-98
+Removed Member From Class: ClassName=Sheet3 Member=J23
+Change Component Footprint: Designator=C13 Old Footprint=CAPC3225X140N New Footprint=FP-GRM155-0_05-IPC_B
+Change Component Footprint: Designator=C14 Old Footprint=CAPC3225X140N New Footprint=FP-GRM155-0_05-IPC_B
+Change Component Footprint: Designator=C18 Old Footprint=FP-GRM155-0_05-IPC_B New Footprint=CAPC3225X140N
+Change Component Footprint: Designator=C19 Old Footprint=FP-GRM155-0_05-IPC_B New Footprint=CAPC3225X140N
+Change Footprint: Footprint Not Found JST_B4B-XH-A
+Change Footprint: Footprint Not Found JST_B4B-XH-A
+Change Component Footprint: Designator=J16 Old Footprint=JST_B4B-XH-A New Footprint=FP-S8B-XH-A-1_LF_SN-MFG
+Change Component Footprint: Designator=J17 Old Footprint=JST_B4B-XH-A New Footprint=FP-S8B-XH-A-1_LF_SN-MFG
+Change Component Footprint: Designator=J18 Old Footprint=JST_B4B-XH-A New Footprint=FP-S8B-XH-A-1_LF_SN-MFG
+Change Footprint: Footprint Not Found JST_S2B-XH-A(LF)(SN)
+Change Footprint: Footprint Not Found JST_B4B-XH-A
+Change Footprint: Footprint Not Found KEYSTONE_5003
+Change Footprint: Footprint Not Found KEYSTONE_5000
+Change Component Comment : Designator=C38 Old Comment=1uf New Comment=100nf
+Change Component Comment : Designator=C39 Old Comment=100nf New Comment=1uf
+Change Component Comment : Designator=C13 Old Comment=100nf New Comment=GRM155D80G225ME95D
+Change Component Comment : Designator=C14 Old Comment=100nf New Comment=GRM155D80G225ME95D
+Change Component Comment : Designator=TP3 Old Comment=5000 New Comment=5003
+Change Component Comment : Designator=TP1 Old Comment=5003 New Comment=5000
+Change Component Comment : Designator=J8 Old Comment=B4B-XH-A New Comment=S2B-XH-A(LF)(SN)
+Change Component Comment : Designator=J16 Old Comment=B4B-XH-A New Comment=S8B-XH-A-1(LF)(SN)
+Change Component Comment : Designator=J17 Old Comment=B4B-XH-A New Comment=S8B-XH-A-1(LF)(SN)
+Change Component Comment : Designator=J18 Old Comment=B4B-XH-A New Comment=S8B-XH-A-1(LF)(SN)
+Change Component Comment : Designator=C18 Old Comment=GRM155D80G225ME95D New Comment=100nf
+Change Component Comment : Designator=C19 Old Comment=GRM155D80G225ME95D New Comment=100nf
+Change Component Comment : Designator=J6 Old Comment=S2B-XH-A(LF)(SN) New Comment=B4B-XH-A
+Change Component Comment : Designator=J20 Old Comment=S8B-XH-A-1(LF)(SN) New Comment=B4B-XH-A
+Change Component Comment : Designator=J21 Old Comment=S8B-XH-A-1(LF)(SN) New Comment=B4B-XH-A
+Change Managed Component Library Link : Designator=C13 Old VaultGUID= New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID= New ItemGUID=175A0326-471E-4FF6-BE61-E7C5E7EB1DC6 Old RevisionGUID= New RevisionGUID=8F2FDE30-739F-48B6-BBBE-AAA7212C8FF6
+Change Managed Component Library Link : Designator=C14 Old VaultGUID= New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID= New ItemGUID=175A0326-471E-4FF6-BE61-E7C5E7EB1DC6 Old RevisionGUID= New RevisionGUID=8F2FDE30-739F-48B6-BBBE-AAA7212C8FF6
+Change Managed Component Library Link : Designator=C18 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=175A0326-471E-4FF6-BE61-E7C5E7EB1DC6 New ItemGUID= Old RevisionGUID=8F2FDE30-739F-48B6-BBBE-AAA7212C8FF6 New RevisionGUID=
+Change Managed Component Library Link : Designator=C19 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=175A0326-471E-4FF6-BE61-E7C5E7EB1DC6 New ItemGUID= Old RevisionGUID=8F2FDE30-739F-48B6-BBBE-AAA7212C8FF6 New RevisionGUID=
+Change Managed Component Library Link : Designator=J16 Old VaultGUID= New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID= New ItemGUID=830D769F-20F5-40A8-9524-74CEC8B4BA04 Old RevisionGUID= New RevisionGUID=C0BDD414-308C-40BE-B483-5CDA60C8BD3A
+Change Managed Component Library Link : Designator=J17 Old VaultGUID= New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID= New ItemGUID=830D769F-20F5-40A8-9524-74CEC8B4BA04 Old RevisionGUID= New RevisionGUID=C0BDD414-308C-40BE-B483-5CDA60C8BD3A
+Change Managed Component Library Link : Designator=J18 Old VaultGUID= New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID= New ItemGUID=830D769F-20F5-40A8-9524-74CEC8B4BA04 Old RevisionGUID= New RevisionGUID=C0BDD414-308C-40BE-B483-5CDA60C8BD3A
+Change Managed Component Library Link : Designator=J20 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=830D769F-20F5-40A8-9524-74CEC8B4BA04 New ItemGUID= Old RevisionGUID=C0BDD414-308C-40BE-B483-5CDA60C8BD3A New RevisionGUID=
+Change Managed Component Library Link : Designator=J21 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=830D769F-20F5-40A8-9524-74CEC8B4BA04 New ItemGUID= Old RevisionGUID=C0BDD414-308C-40BE-B483-5CDA60C8BD3A New RevisionGUID=
+Change component parameters: Designator = "J6" ("J6"); Footprint = "JST_S2B-XH-A(LF)(SN)"; UniqueID = "\GNHHYCAX" ("\GNHHYCAX")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B4B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J8" ("J8"); Footprint = "JST_B4B-XH-A"; UniqueID = "\EFHSMVET" ("\EFHSMVET")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/S2B-XH-A(LF)(SN)/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "S2B-XH-A(LF)(SN)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/S2B-XH-A(LF)(SN)/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "TP1" ("TP1"); Footprint = "KEYSTONE_5003"; UniqueID = "\IOQFPUZP" ("\IOQFPUZP")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/5000/Keystone/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Keystone Electronics"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "Test Point Keystone Electronics"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/5000/Keystone/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "TP3" ("TP3"); Footprint = "KEYSTONE_5000"; UniqueID = "\OEDAJDXX" ("\OEDAJDXX")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/5003/Keystone/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Keystone Electronics Corp."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "5003"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/5003/Keystone/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "C13" ("C13"); Footprint = "CAPC3225X140N"; UniqueID = "\PJNUDLRE" ("\PJNUDLRE")
+Change component parameters (AddParameter): Name = "Capacitance"; Value = "2.2uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Imperial)"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Metric)"; Value = "1005"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Depth"; Value = "0.5mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Dielectric"; Value = "X6T"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.5mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = "1mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "105°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "No SVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Thickness"; Value = "500um"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "20%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = "4V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "4V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating (DC)"; Value = "4V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C14" ("C14"); Footprint = "CAPC3225X140N"; UniqueID = "\FCIXIPAV" ("\FCIXIPAV")
+Change component parameters (AddParameter): Name = "Capacitance"; Value = "2.2uF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Imperial)"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Metric)"; Value = "1005"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Depth"; Value = "0.5mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Dielectric"; Value = "X6T"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.5mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = "1mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "105°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "No SVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Thickness"; Value = "500um"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "20%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = "4V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "4V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating (DC)"; Value = "4V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C18" ("C18"); Footprint = "FP-GRM155-0_05-IPC_B"; UniqueID = "\MKIMAVMQ" ("\MKIMAVMQ")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "C19" ("C19"); Footprint = "FP-GRM155-0_05-IPC_B"; UniqueID = "\EGYRXDHY" ("\EGYRXDHY")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "KEMET"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "C1210W104KCRACTU"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "1210 Yageo / Phycomp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/C1210W104KCRACTU/Kemet/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J16" ("J16"); Footprint = "JST_B4B-XH-A"; UniqueID = "\HBKFCTRH" ("\HBKFCTRH")
+Change component parameters (AddParameter): Name = "Connector Type"; Value = "Header"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Finish - Mating"; Value = "TIN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "Brass"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Shape"; Value = "Square"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Type"; Value = "Male Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Fastening Type"; Value = "Detent"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Flammability Rating"; Value = "UL94 V-0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Insulation Color"; Value = "Natural"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Insulation Material"; Value = "Nylon"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "Lead Free"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-25°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Positions"; Value = "8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "XH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Press-Fit"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "250V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J17" ("J17"); Footprint = "JST_B4B-XH-A"; UniqueID = "\BLNSDHYU" ("\BLNSDHYU")
+Change component parameters (AddParameter): Name = "Connector Type"; Value = "Header"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Finish - Mating"; Value = "TIN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "Brass"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Shape"; Value = "Square"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Type"; Value = "Male Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Fastening Type"; Value = "Detent"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Flammability Rating"; Value = "UL94 V-0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Insulation Color"; Value = "Natural"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Insulation Material"; Value = "Nylon"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "Lead Free"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-25°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Positions"; Value = "8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "XH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Press-Fit"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "250V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J18" ("J18"); Footprint = "JST_B4B-XH-A"; UniqueID = "\AERNTFNX" ("\AERNTFNX")
+Change component parameters (AddParameter): Name = "Connector Type"; Value = "Header"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Finish - Mating"; Value = "TIN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "Brass"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Shape"; Value = "Square"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Type"; Value = "Male Pin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Fastening Type"; Value = "Detent"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Flammability Rating"; Value = "UL94 V-0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Insulation Color"; Value = "Natural"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Insulation Material"; Value = "Nylon"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "Lead Free"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-25°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Through Hole"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Positions"; Value = "8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "XH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Press-Fit"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "250V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J20" ("J20"); Footprint = "FP-S8B-XH-A-1_LF_SN-MFG"; UniqueID = "\NAEMGZFY" ("\NAEMGZFY")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B4B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J21" ("J21"); Footprint = "FP-S8B-XH-A-1_LF_SN-MFG"; UniqueID = "\HOTASLWH" ("\HOTASLWH")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "B4B-XH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/B4B-XH-A/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add component: Footprint Not Found JST_B4B-XH-A
+Added Pin To Net: NetName=HSE_IN Pin=C13-1
+Added Pin To Net: NetName=HSE_OUT Pin=C13-2
+Added Pin To Net: NetName=LSE_IN Pin=C14-1
+Added Pin To Net: NetName=LSE_OUT Pin=C14-2
+Added Pin To Net: NetName=+3V3 Pin=C18-1
+Added Pin To Net: NetName=GND Pin=C18-2
+Added Pin To Net: NetName=+3V3 Pin=C19-1
+Added Pin To Net: NetName=GND Pin=C19-2
+Added Pin To Net: NetName=GND Pin=J6-1
+Added Pin To Net: NetName=+3V3 Pin=J6-2
+Add Pin To Net: Unknown Pin: Pin J6-3
+Add Pin To Net: Unknown Pin: Pin J6-4
+Added Pin To Net: NetName=+5V Pin=J8-1
+Added Pin To Net: NetName=GND Pin=J8-2
+Added Pin To Net: NetName=PC0 Pin=J9-1
+Added Pin To Net: NetName=PC1 Pin=J9-2
+Added Pin To Net: NetName=PC2 Pin=J9-3
+Added Pin To Net: NetName=PC3 Pin=J9-4
+Added Pin To Net: NetName=PA0 Pin=J9-5
+Added Pin To Net: NetName=PA1 Pin=J9-6
+Added Pin To Net: NetName=PA2 Pin=J9-7
+Added Pin To Net: NetName=PA3 Pin=J9-8
+Added Pin To Net: NetName=PWM0 Pin=J10-1
+Added Pin To Net: NetName=PWM1 Pin=J10-2
+Added Pin To Net: NetName=PWM2 Pin=J10-3
+Added Pin To Net: NetName=PWM3 Pin=J10-4
+Added Pin To Net: NetName=PWM4 Pin=J10-5
+Added Pin To Net: NetName=PWM5 Pin=J10-6
+Added Pin To Net: NetName=PWM6 Pin=J10-7
+Added Pin To Net: NetName=PWM7 Pin=J10-8
+Added Pin To Net: NetName=PF3 Pin=J11-1
+Added Pin To Net: NetName=PF4 Pin=J11-2
+Added Pin To Net: NetName=PF5 Pin=J11-3
+Added Pin To Net: NetName=PF6 Pin=J11-4
+Added Pin To Net: NetName=PF7 Pin=J11-5
+Added Pin To Net: NetName=PF8 Pin=J11-6
+Added Pin To Net: NetName=PF9 Pin=J11-7
+Added Pin To Net: NetName=PF10 Pin=J11-8
+Added Pin To Net: NetName=PG0 Pin=J12-1
+Added Pin To Net: NetName=PG1 Pin=J12-2
+Added Pin To Net: NetName=PG2 Pin=J12-3
+Added Pin To Net: NetName=PG3 Pin=J12-4
+Added Pin To Net: NetName=PG4 Pin=J12-5
+Added Pin To Net: NetName=PG5 Pin=J12-6
+Added Pin To Net: NetName=PG6 Pin=J12-7
+Added Pin To Net: NetName=PG7 Pin=J12-8
+Added Pin To Net: NetName=PE8 Pin=J13-1
+Added Pin To Net: NetName=PE9 Pin=J13-2
+Added Pin To Net: NetName=PE10 Pin=J13-3
+Added Pin To Net: NetName=PE11 Pin=J13-4
+Added Pin To Net: NetName=PE12 Pin=J13-5
+Added Pin To Net: NetName=PE13 Pin=J13-6
+Added Pin To Net: NetName=PE14 Pin=J13-7
+Added Pin To Net: NetName=PE15 Pin=J13-8
+Added Pin To Net: NetName=PD8 Pin=J14-1
+Added Pin To Net: NetName=PD9 Pin=J14-2
+Added Pin To Net: NetName=PD10 Pin=J14-3
+Added Pin To Net: NetName=PD11 Pin=J14-4
+Added Pin To Net: NetName=PD12 Pin=J14-5
+Added Pin To Net: NetName=PD13 Pin=J14-6
+Added Pin To Net: NetName=PD14 Pin=J14-7
+Added Pin To Net: NetName=PD15 Pin=J14-8
+Added Pin To Net: NetName=PE0 Pin=J15-1
+Added Pin To Net: NetName=PE1 Pin=J15-2
+Added Pin To Net: NetName=PE2 Pin=J15-3
+Added Pin To Net: NetName=PE3 Pin=J15-4
+Added Pin To Net: NetName=PE4 Pin=J15-5
+Added Pin To Net: NetName=PE5 Pin=J15-6
+Added Pin To Net: NetName=PE6 Pin=J15-7
+Added Pin To Net: NetName=PE7 Pin=J15-8
+Added Pin To Net: NetName=PA8 Pin=J16-1
+Added Pin To Net: NetName=PA11 Pin=J16-2
+Added Pin To Net: NetName=PA12 Pin=J16-3
+Added Pin To Net: NetName=PB0 Pin=J16-4
+Added Pin To Net: NetName=PB1 Pin=J16-5
+Added Pin To Net: NetName=PB4 Pin=J16-6
+Added Pin To Net: NetName=PB5 Pin=J16-7
+Added Pin To Net: NetName=PB12 Pin=J16-8
+Added Pin To Net: NetName=PB13 Pin=J17-1
+Added Pin To Net: NetName=PC5 Pin=J17-2
+Added Pin To Net: NetName=PC13 Pin=J17-3
+Added Pin To Net: NetName=PD0 Pin=J17-4
+Added Pin To Net: NetName=PD1 Pin=J17-5
+Added Pin To Net: NetName=PD2 Pin=J17-6
+Added Pin To Net: NetName=PD3 Pin=J17-7
+Added Pin To Net: NetName=PD4 Pin=J17-8
+Added Pin To Net: NetName=PD7 Pin=J18-1
+Added Pin To Net: NetName=PF0 Pin=J18-2
+Added Pin To Net: NetName=PF1 Pin=J18-3
+Added Pin To Net: NetName=PF2 Pin=J18-4
+Added Pin To Net: NetName=PF11 Pin=J18-5
+Added Pin To Net: NetName=PF12 Pin=J18-6
+Added Pin To Net: NetName=PF13 Pin=J18-7
+Added Pin To Net: NetName=PF14 Pin=J18-8
+Added Pin To Net: NetName=PF15 Pin=J19-1
+Added Pin To Net: NetName=PG8 Pin=J19-2
+Added Pin To Net: NetName=PG9 Pin=J19-3
+Added Pin To Net: NetName=PG10 Pin=J19-4
+Added Pin To Net: NetName=PG11 Pin=J19-5
+Added Pin To Net: NetName=PG12 Pin=J19-6
+Added Pin To Net: NetName=PG14 Pin=J19-7
+Added Pin To Net: NetName=PG15 Pin=J19-8
+Added Pin To Net: NetName=UART_A_TX Pin=J20-1
+Added Pin To Net: NetName=UART_A_RX Pin=J20-2
+Added Pin To Net: NetName=GND Pin=J20-3
+Added Pin To Net: NetName=+3V3 Pin=J20-4
+Added Pin To Net: NetName=UART_B_TX Pin=J21-1
+Added Pin To Net: NetName=UART_B_RX Pin=J21-2
+Added Pin To Net: NetName=GND Pin=J21-3
+Added Pin To Net: NetName=+3V3 Pin=J21-4
+Add Pin To Net: Unknown Pin: Pin J22-1
+Add Pin To Net: Unknown Pin: Pin J22-2
+Add Pin To Net: Unknown Pin: Pin J22-3
+Add Pin To Net: Unknown Pin: Pin J22-4
+Added Pin To Net: NetName=+5V Pin=TP1-TP
+Added Pin To Net: NetName=+3V3 Pin=TP3-TP
+Added Pin To Net: NetName=PWM0 Pin=U1-96
+Added Pin To Net: NetName=PWM1 Pin=U1-97
+Added Pin To Net: NetName=PWM2 Pin=U1-98
+Added Pin To Net: NetName=PWM3 Pin=U1-99
+Added Pin To Net: NetName=USART1_RX Pin=U3-2
+Added Pin To Net: NetName=USART1_TX Pin=U3-3
+Add Class Member: Failed to add class member : Component J22 B4B-XH-A

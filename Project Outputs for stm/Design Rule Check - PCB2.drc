@@ -1,0 +1,294 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\Public\Documents\Altium\stm\PCB2.PcbDoc
+Date     : 25-12-2026
+Time     : 11:45:22
+
+Processing Rule : Clearance Constraint (Gap=4mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (Disabled)(All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=6mil) (Max=20mil) (Preferred=10mil) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=8mil) (Max=30mil) (Preferred=20mil) (InNet('+5V'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=10mil) (Max=30mil) (Preferred=20mil) (InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Minimum Annular Ring (Minimum=5mil) (All)
+   Violation between Minimum Annular Ring: (No Ring) Pad Free-1(6455mil,11325mil) on Multi-Layer (Annular Ring missing on Top Layer)
+   Violation between Minimum Annular Ring: (No Ring) Pad Free-2(10075mil,11320mil) on Multi-Layer (Annular Ring missing on Top Layer)
+   Violation between Minimum Annular Ring: (No Ring) Pad Free-3(10060mil,7675mil) on Multi-Layer (Annular Ring missing on Top Layer)
+   Violation between Minimum Annular Ring: (No Ring) Pad Free-4(6455mil,7675mil) on Multi-Layer (Annular Ring missing on Top Layer)
+Rule Violations :4
+
+Processing Rule : Acute Angle Constraint (Minimum=60.000) (All)
+   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Pad C32-1(9030mil,10058.07mil) on Top Layer And Track (9030mil,10058.07mil)(9085.07mil,10058.07mil) on Top Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Track (9090.907mil,9929.093mil)(9135mil,9885mil) on Top Layer And Via (9135mil,9885mil) from Top Layer to Bottom Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (58.500 < 60.000) Between Pad J4-3(8576.85mil,10780mil) on Multi-Layer And Track (8576.85mil,10810.534mil)(8620mil,10853.684mil) on Bottom Layer (Angle = 58.500)
+   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Track (8834.353mil,10590mil)(9106mil,10590mil) on Bottom Layer And Track (8916mil,10780mil)(9106mil,10590mil) on Bottom Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Pad C15-1(8890mil,9941.93mil) on Top Layer And Track (8945.386mil,9941.93mil)(8953.456mil,9950mil) on Top Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.172 < 60.000) Between Pad D1-6(7654.212mil,8292.402mil) on Top Layer And Track (7680mil,8292.402mil)(7692mil,8304.402mil) on Top Layer (Angle = 45.172)
+   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Pad F1-1(7802.952mil,8065mil) on Top Layer And Track (7802.952mil,8065mil)(7860.708mil,8007.244mil) on Top Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 60.000) Between Pad C27-1(8461.93mil,9100mil) on Top Layer And Track (8461.93mil,9100mil)(8541.93mil,9020mil) on Top Layer (Angle = 45.000)
+Rule Violations :8
+
+Processing Rule : Hole Size Constraint (Min=10mil) (Max=250mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=3mil) (All),(All)
+   Violation between Minimum Solder Mask Sliver Constraint: (2.08mil < 3mil) Between Pad C12-2(9040mil,9518.07mil) on Top Layer And Via (9045mil,9574mil) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [2.08mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.441mil < 3mil) Between Pad C3-1(7891.929mil,8915mil) on Top Layer And Via (7883.071mil,8845mil) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [0.441mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (2.013mil < 3mil) Between Pad D1-2(7555.788mil,8255mil) on Top Layer And Via (7508.247mil,8231.382mil) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [2.013mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (2.889mil < 3mil) Between Pad J21-(7652.44mil,7830mil) on Multi-Layer And Pad J21-A1_B12(7640.236mil,7872.322mil) on Top Layer [Top Solder] Mask Sliver [2.889mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (2.889mil < 3mil) Between Pad J21-(7880mil,7830mil) on Multi-Layer And Pad J21-B1_A12(7892.204mil,7872.322mil) on Top Layer [Top Solder] Mask Sliver [2.889mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (2.824mil < 3mil) Between Pad U1-140(8546.536mil,10115.944mil) on Top Layer And Via (8560mil,10060mil) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [2.824mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (1.317mil < 3mil) Between Pad U1-141(8566.222mil,10115.944mil) on Top Layer And Via (8560mil,10060mil) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [1.317mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (1.831mil < 3mil) Between Pad U1-67(8034.726mil,9275mil) on Top Layer And Via (8051.77mil,9234.291mil) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [1.831mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (2.87mil < 3mil) Between Via (9751mil,9339mil) from Top Layer to Bottom Layer And Via (9770mil,9358mil) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [2.87mil] / [Bottom Solder] Mask Sliver [2.87mil]
+Rule Violations :9
+
+Processing Rule : Silk To Solder Mask (Clearance=3mil) (IsPad),(All)
+   Violation between Silk To Solder Mask Clearance Constraint: (1.97mil < 3mil) Between Pad D2-A(9179.566mil,8455mil) on Top Layer And Track (9207.126mil,8431.378mil)(9222.874mil,8431.378mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.97mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (1.97mil < 3mil) Between Pad D2-A(9179.566mil,8455mil) on Top Layer And Track (9207.126mil,8478.622mil)(9222.874mil,8478.622mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.97mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (1.97mil < 3mil) Between Pad D2-C(9250.434mil,8455mil) on Top Layer And Track (9207.126mil,8431.378mil)(9222.874mil,8431.378mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.97mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (1.97mil < 3mil) Between Pad D2-C(9250.434mil,8455mil) on Top Layer And Track (9207.126mil,8478.622mil)(9222.874mil,8478.622mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.97mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (1.97mil < 3mil) Between Pad D3-A(9540.434mil,8445mil) on Top Layer And Track (9497.126mil,8421.378mil)(9512.874mil,8421.378mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.97mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (1.97mil < 3mil) Between Pad D3-A(9540.434mil,8445mil) on Top Layer And Track (9497.126mil,8468.622mil)(9512.874mil,8468.622mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.97mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (1.97mil < 3mil) Between Pad D3-C(9469.566mil,8445mil) on Top Layer And Track (9497.126mil,8421.378mil)(9512.874mil,8421.378mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.97mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (1.97mil < 3mil) Between Pad D3-C(9469.566mil,8445mil) on Top Layer And Track (9497.126mil,8468.622mil)(9512.874mil,8468.622mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.97mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.786mil < 3mil) Between Pad D4-1(7425.708mil,10455mil) on Top Layer And Text "*" (7495mil,10430mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.786mil]
+Rule Violations :9
+
+Processing Rule : Silk to Silk (Clearance=3mil) (All),(All)
+   Violation between Silk To Silk Clearance Constraint: (0.044mil < 3mil) Between Arc (7225.118mil,10670mil) on Top Overlay And Text "J22" (7269.995mil,10625.013mil) on Top Overlay Silk Text to Silk Clearance [0.044mil]
+   Violation between Silk To Silk Clearance Constraint: (2.524mil < 3mil) Between Text "J7" (9684.995mil,8920.008mil) on Top Overlay And Track (9696.456mil,8464.566mil)(9696.456mil,9346.456mil) on Top Overlay Silk Text to Silk Clearance [2.524mil]
+   Violation between Silk To Silk Clearance Constraint: (2.52mil < 3mil) Between Text "R10" (9206.805mil,8817.512mil) on Top Overlay And Text "R2" (9204.995mil,8755.008mil) on Top Overlay Silk Text to Silk Clearance [2.52mil]
+Rule Violations :3
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Board Clearance Constraint (Gap=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Parallel Segment Constraint (Gap=10mil ) (Limit=200mil) (All),(All)
+   Violation between Parallel Segment Constraint: (363.024mil > 200mil) Between Net +3V3 And Net GND Gap < 10mil; Actual Parallel Span = 363.024mil
+   Violation between Parallel Segment Constraint: (334mil > 200mil) Between Net FLASH_CS And Net PA3 Gap < 10mil; Actual Parallel Span = 334mil
+   Violation between Parallel Segment Constraint: (337.836mil > 200mil) Between Net FLASH_CS And Net SPI1_MISO Gap < 10mil; Actual Parallel Span = 337.836mil
+   Violation between Parallel Segment Constraint: (215.837mil > 200mil) Between Net FLASH_WP And Net SPI1_MOSI Gap < 10mil; Actual Parallel Span = 215.837mil
+   Violation between Parallel Segment Constraint: (214mil > 200mil) Between Net HSE_IN And Net LSE_OUT Gap < 10mil; Actual Parallel Span = 214mil
+   Violation between Parallel Segment Constraint: (323.543mil > 200mil) Between Net HSE_IN And Net PC0 Gap < 10mil; Actual Parallel Span = 323.543mil
+   Violation between Parallel Segment Constraint: (258mil > 200mil) Between Net HSE_OUT And Net PF10 Gap < 10mil; Actual Parallel Span = 258mil
+   Violation between Parallel Segment Constraint: (260.38mil > 200mil) Between Net I2C1_SCL And Net I2C1_SDA Gap < 10mil; Actual Parallel Span = 260.38mil
+   Violation between Parallel Segment Constraint: (629.448mil > 200mil) Between Net I2C1_SCL And Net PE7 Gap < 10mil; Actual Parallel Span = 629.448mil
+   Violation between Parallel Segment Constraint: (232.647mil > 200mil) Between Net I2C1_SDA And Net NRST Gap < 10mil; Actual Parallel Span = 232.647mil
+   Violation between Parallel Segment Constraint: (316mil > 200mil) Between Net NRST And Net PC2 Gap < 10mil; Actual Parallel Span = 316mil
+   Violation between Parallel Segment Constraint: (257.119mil > 200mil) Between Net NRST And Net PE2 Gap < 10mil; Actual Parallel Span = 257.119mil
+   Violation between Parallel Segment Constraint: (212.421mil > 200mil) Between Net NRST And Net USART1_TX Gap < 10mil; Actual Parallel Span = 212.421mil
+   Violation between Parallel Segment Constraint: (402.7mil > 200mil) Between Net PA0 And Net PA2 Gap < 10mil; Actual Parallel Span = 402.7mil
+   Violation between Parallel Segment Constraint: (909.188mil > 200mil) Between Net PA1 And Net PA2 Gap < 10mil; Actual Parallel Span = 909.188mil
+   Violation between Parallel Segment Constraint: (499.148mil > 200mil) Between Net PA12 And Net PB13 Gap < 10mil; Actual Parallel Span = 499.148mil
+   Violation between Parallel Segment Constraint: (448mil > 200mil) Between Net PA12 And Net SWDIO Gap < 10mil; Actual Parallel Span = 448mil
+   Violation between Parallel Segment Constraint: (610.101mil > 200mil) Between Net PB0 And Net PB1 Gap < 10mil; Actual Parallel Span = 610.101mil
+   Violation between Parallel Segment Constraint: (573.666mil > 200mil) Between Net PB0 And Net PC5 Gap < 10mil; Actual Parallel Span = 573.666mil
+   Violation between Parallel Segment Constraint: (238.96mil > 200mil) Between Net PB0 And Net USART1_RX Gap < 10mil; Actual Parallel Span = 238.96mil
+   Violation between Parallel Segment Constraint: (213.162mil > 200mil) Between Net PB1 And Net PWM5 Gap < 10mil; Actual Parallel Span = 213.162mil
+   Violation between Parallel Segment Constraint: (370mil > 200mil) Between Net PB12 And Net PD11 Gap < 10mil; Actual Parallel Span = 370mil
+   Violation between Parallel Segment Constraint: (429mil > 200mil) Between Net PB13 And Net SWCLK Gap < 10mil; Actual Parallel Span = 429mil
+   Violation between Parallel Segment Constraint: (245.843mil > 200mil) Between Net PC1 And Net PC2 Gap < 10mil; Actual Parallel Span = 245.843mil
+   Violation between Parallel Segment Constraint: (402.631mil > 200mil) Between Net PC13 And Net PD0 Gap < 10mil; Actual Parallel Span = 402.631mil
+   Violation between Parallel Segment Constraint: (273.868mil > 200mil) Between Net PC13 And Net SPI3_MOSI Gap < 10mil; Actual Parallel Span = 273.868mil
+   Violation between Parallel Segment Constraint: (647.6mil > 200mil) Between Net PD0 And Net PD1 Gap < 10mil; Actual Parallel Span = 647.6mil
+   Violation between Parallel Segment Constraint: (583.68mil > 200mil) Between Net PD11 And Net PF13 Gap < 10mil; Actual Parallel Span = 583.68mil
+   Violation between Parallel Segment Constraint: (849.837mil > 200mil) Between Net PD2 And Net PD3 Gap < 10mil; Actual Parallel Span = 849.837mil
+   Violation between Parallel Segment Constraint: (525.697mil > 200mil) Between Net PD3 And Net PD4 Gap < 10mil; Actual Parallel Span = 525.697mil
+   Violation between Parallel Segment Constraint: (454.164mil > 200mil) Between Net PD4 And Net UART_B_TX Gap < 10mil; Actual Parallel Span = 454.164mil
+   Violation between Parallel Segment Constraint: (517.056mil > 200mil) Between Net PE0 And Net PE1 Gap < 10mil; Actual Parallel Span = 517.056mil
+   Violation between Parallel Segment Constraint: (1185.628mil > 200mil) Between Net PE10 And Net PE11 Gap < 10mil; Actual Parallel Span = 1185.628mil
+   Violation between Parallel Segment Constraint: (288.516mil > 200mil) Between Net PE14 And Net PE15 Gap < 10mil; Actual Parallel Span = 288.516mil
+   Violation between Parallel Segment Constraint: (350.936mil > 200mil) Between Net PF0 And Net PWM3 Gap < 10mil; Actual Parallel Span = 350.936mil
+   Violation between Parallel Segment Constraint: (907.23mil > 200mil) Between Net PF10 And Net PF8 Gap < 10mil; Actual Parallel Span = 907.23mil
+   Violation between Parallel Segment Constraint: (250mil > 200mil) Between Net PF15 And Net PG0 Gap < 10mil; Actual Parallel Span = 250mil
+   Violation between Parallel Segment Constraint: (301.142mil > 200mil) Between Net PF2 And Net PF7 Gap < 10mil; Actual Parallel Span = 301.142mil
+   Violation between Parallel Segment Constraint: (249.37mil > 200mil) Between Net PF4 And Net PF5 Gap < 10mil; Actual Parallel Span = 249.37mil
+   Violation between Parallel Segment Constraint: (389.958mil > 200mil) Between Net PG10 And Net PG11 Gap < 10mil; Actual Parallel Span = 389.958mil
+   Violation between Parallel Segment Constraint: (685.796mil > 200mil) Between Net PG10 And Net PG9 Gap < 10mil; Actual Parallel Span = 685.796mil
+   Violation between Parallel Segment Constraint: (323.642mil > 200mil) Between Net PG12 And Net SPI3_MOSI Gap < 10mil; Actual Parallel Span = 323.642mil
+   Violation between Parallel Segment Constraint: (1068.142mil > 200mil) Between Net PG5 And Net PG6 Gap < 10mil; Actual Parallel Span = 1068.142mil
+   Violation between Parallel Segment Constraint: (1016mil > 200mil) Between Net PG5 And Net PWM7 Gap < 10mil; Actual Parallel Span = 1016mil
+   Violation between Parallel Segment Constraint: (487.36mil > 200mil) Between Net PG9 And Net UART_B_RX Gap < 10mil; Actual Parallel Span = 487.36mil
+   Violation between Parallel Segment Constraint: (446.756mil > 200mil) Between Net SPI3_NSS And Net SWCLK Gap < 10mil; Actual Parallel Span = 446.756mil
+   Violation between Parallel Segment Constraint: (519.126mil > 200mil) Between Net UART_B_RX And Net UART_B_TX Gap < 10mil; Actual Parallel Span = 519.126mil
+Rule Violations :47
+
+Processing Rule : Length Constraint (Min=0mil) (Max=99999mil) (All)
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=50mil) (All)
+   Violation between Matched Net Lengths: Between Net +3V3 And Net NRST Length:3912.713mil is not within 50mil tolerance of Length:8611.273mil (4648.559mil short) 
+   Violation between Matched Net Lengths: Between Net +5V And Net NRST Length:0mil is not within 50mil tolerance of Length:8611.273mil (8561.273mil short) 
+   Violation between Matched Net Lengths: Between Net BOOT0 And Net NRST Length:3154.267mil is not within 50mil tolerance of Length:8611.273mil (5407.005mil short) 
+   Violation between Matched Net Lengths: Between Net CC1 And Net NRST Length:987.821mil is not within 50mil tolerance of Length:8611.273mil (7573.452mil short) 
+   Violation between Matched Net Lengths: Between Net CC2 And Net NRST Length:1000.335mil is not within 50mil tolerance of Length:8611.273mil (7560.938mil short) 
+   Violation between Matched Net Lengths: Between Net CH_DTR And Net NRST Length:418.865mil is not within 50mil tolerance of Length:8611.273mil (8142.408mil short) 
+   Violation between Matched Net Lengths: Between Net CH_X0 And Net NRST Length:602.62mil is not within 50mil tolerance of Length:8611.273mil (7958.653mil short) 
+   Violation between Matched Net Lengths: Between Net CH_X1 And Net NRST Length:450.388mil is not within 50mil tolerance of Length:8611.273mil (8110.885mil short) 
+   Violation between Matched Net Lengths: Between Net DTR_NST And Net NRST Length:2087.259mil is not within 50mil tolerance of Length:8611.273mil (6474.014mil short) 
+   Violation between Matched Net Lengths: Between Net FLASH_CS And Net NRST Length:1457.69mil is not within 50mil tolerance of Length:8611.273mil (7103.583mil short) 
+   Violation between Matched Net Lengths: Between Net FLASH_HOLD And Net NRST Length:322.997mil is not within 50mil tolerance of Length:8611.273mil (8238.276mil short) 
+   Violation between Matched Net Lengths: Between Net FLASH_WP And Net NRST Length:1551.578mil is not within 50mil tolerance of Length:8611.273mil (7009.695mil short) 
+   Violation between Matched Net Lengths: Between Net GND And Net NRST Length:0mil is not within 50mil tolerance of Length:8611.273mil (8561.273mil short) 
+   Violation between Matched Net Lengths: Between Net HSE_IN And Net NRST Length:2089.32mil is not within 50mil tolerance of Length:8611.273mil (6471.952mil short) 
+   Violation between Matched Net Lengths: Between Net HSE_OUT And Net NRST Length:2033.71mil is not within 50mil tolerance of Length:8611.273mil (6527.562mil short) 
+   Violation between Matched Net Lengths: Between Net I2C1_SCL And Net NRST Length:5989.081mil is not within 50mil tolerance of Length:8611.273mil (2572.192mil short) 
+   Violation between Matched Net Lengths: Between Net I2C1_SDA And Net NRST Length:5958.366mil is not within 50mil tolerance of Length:8611.273mil (2602.907mil short) 
+   Violation between Matched Net Lengths: Between Net LED_USER And Net NRST Length:2429.888mil is not within 50mil tolerance of Length:8611.273mil (6131.385mil short) 
+   Violation between Matched Net Lengths: Between Net LSE_IN And Net NRST Length:1255.12mil is not within 50mil tolerance of Length:8611.273mil (7306.153mil short) 
+   Violation between Matched Net Lengths: Between Net LSE_OUT And Net NRST Length:731.225mil is not within 50mil tolerance of Length:8611.273mil (7830.048mil short) 
+   Violation between Matched Net Lengths: Between Net NetD2_A And Net NRST Length:272.02mil is not within 50mil tolerance of Length:8611.273mil (8289.253mil short) 
+   Violation between Matched Net Lengths: Between Net NetD3_A And Net NRST Length:530.604mil is not within 50mil tolerance of Length:8611.273mil (8030.669mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PA0 Length:1642.091mil is not within 50mil tolerance of Length:8611.273mil (6919.182mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PA1 Length:1748.812mil is not within 50mil tolerance of Length:8611.273mil (6812.461mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PA11 Length:2405.391mil is not within 50mil tolerance of Length:8611.273mil (6155.882mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PA12 Length:1692.485mil is not within 50mil tolerance of Length:8611.273mil (6868.788mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PA2 Length:1800.175mil is not within 50mil tolerance of Length:8611.273mil (6761.098mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PA3 Length:1927.126mil is not within 50mil tolerance of Length:8611.273mil (6634.146mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PA8 Length:2142.294mil is not within 50mil tolerance of Length:8611.273mil (6418.979mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PB0 Length:3535.654mil is not within 50mil tolerance of Length:8611.273mil (5025.619mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PB1 Length:3670.941mil is not within 50mil tolerance of Length:8611.273mil (4890.332mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PB12 Length:3775.324mil is not within 50mil tolerance of Length:8611.273mil (4785.949mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PB13 Length:2006.916mil is not within 50mil tolerance of Length:8611.273mil (6554.357mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PB2_BOOT1 Length:1393.391mil is not within 50mil tolerance of Length:8611.273mil (7167.882mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PB4 Length:1703.851mil is not within 50mil tolerance of Length:8611.273mil (6857.422mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PB5 Length:1900.754mil is not within 50mil tolerance of Length:8611.273mil (6660.519mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PC0 Length:1387.927mil is not within 50mil tolerance of Length:8611.273mil (7173.346mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PC1 Length:1390.91mil is not within 50mil tolerance of Length:8611.273mil (7170.363mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PC13 Length:1679.744mil is not within 50mil tolerance of Length:8611.273mil (6881.529mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PC2 Length:1576.419mil is not within 50mil tolerance of Length:8611.273mil (6984.854mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PC3 Length:1700.211mil is not within 50mil tolerance of Length:8611.273mil (6861.062mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PC5 Length:2600.498mil is not within 50mil tolerance of Length:8611.273mil (5960.775mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD0 Length:1045.203mil is not within 50mil tolerance of Length:8611.273mil (7516.07mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD1 Length:1077.818mil is not within 50mil tolerance of Length:8611.273mil (7483.455mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD10 Length:2107.493mil is not within 50mil tolerance of Length:8611.273mil (6453.78mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD11 Length:1828.709mil is not within 50mil tolerance of Length:8611.273mil (6732.564mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD12 Length:2146.451mil is not within 50mil tolerance of Length:8611.273mil (6414.822mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD13 Length:2090.712mil is not within 50mil tolerance of Length:8611.273mil (6470.561mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD14 Length:2037.95mil is not within 50mil tolerance of Length:8611.273mil (6523.323mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD15 Length:1795.078mil is not within 50mil tolerance of Length:8611.273mil (6766.195mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD2 Length:1110.433mil is not within 50mil tolerance of Length:8611.273mil (7450.84mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD3 Length:1143.049mil is not within 50mil tolerance of Length:8611.273mil (7418.224mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD4 Length:1173.005mil is not within 50mil tolerance of Length:8611.273mil (7388.268mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD7 Length:3084.232mil is not within 50mil tolerance of Length:8611.273mil (5477.041mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD8 Length:2167.568mil is not within 50mil tolerance of Length:8611.273mil (6393.705mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PD9 Length:2200.311mil is not within 50mil tolerance of Length:8611.273mil (6360.962mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE0 Length:2223.311mil is not within 50mil tolerance of Length:8611.273mil (6337.962mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE1 Length:2122.091mil is not within 50mil tolerance of Length:8611.273mil (6439.182mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE10 Length:2228.848mil is not within 50mil tolerance of Length:8611.273mil (6332.425mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE11 Length:2241.754mil is not within 50mil tolerance of Length:8611.273mil (6319.519mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE12 Length:2301.307mil is not within 50mil tolerance of Length:8611.273mil (6259.966mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE13 Length:1979.503mil is not within 50mil tolerance of Length:8611.273mil (6581.77mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE14 Length:2123.414mil is not within 50mil tolerance of Length:8611.273mil (6437.859mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE15 Length:2040.808mil is not within 50mil tolerance of Length:8611.273mil (6520.465mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE2 Length:1585.898mil is not within 50mil tolerance of Length:8611.273mil (6975.375mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE3 Length:1582.214mil is not within 50mil tolerance of Length:8611.273mil (6979.059mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE4 Length:1548.678mil is not within 50mil tolerance of Length:8611.273mil (7012.595mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE5 Length:1519.59mil is not within 50mil tolerance of Length:8611.273mil (7041.682mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE6 Length:2013.582mil is not within 50mil tolerance of Length:8611.273mil (6547.691mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE7 Length:2568.794mil is not within 50mil tolerance of Length:8611.273mil (5992.479mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE8 Length:2402.022mil is not within 50mil tolerance of Length:8611.273mil (6159.251mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PE9 Length:2375.544mil is not within 50mil tolerance of Length:8611.273mil (6185.729mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF0 Length:3512.787mil is not within 50mil tolerance of Length:8611.273mil (5048.485mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF1 Length:3404.427mil is not within 50mil tolerance of Length:8611.273mil (5156.846mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF10 Length:1221.571mil is not within 50mil tolerance of Length:8611.273mil (7339.702mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF11 Length:2913.765mil is not within 50mil tolerance of Length:8611.273mil (5647.508mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF12 Length:2946.652mil is not within 50mil tolerance of Length:8611.273mil (5614.621mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF13 Length:2859.491mil is not within 50mil tolerance of Length:8611.273mil (5701.782mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF14 Length:2552.773mil is not within 50mil tolerance of Length:8611.273mil (6008.5mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF15 Length:2125.492mil is not within 50mil tolerance of Length:8611.273mil (6435.78mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF2 Length:4018.613mil is not within 50mil tolerance of Length:8611.273mil (4542.66mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF3 Length:1440.039mil is not within 50mil tolerance of Length:8611.273mil (7121.234mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF4 Length:1320.376mil is not within 50mil tolerance of Length:8611.273mil (7240.896mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF5 Length:1287.194mil is not within 50mil tolerance of Length:8611.273mil (7274.079mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF6 Length:1241.585mil is not within 50mil tolerance of Length:8611.273mil (7319.687mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF7 Length:1352.02mil is not within 50mil tolerance of Length:8611.273mil (7209.253mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF8 Length:1414.072mil is not within 50mil tolerance of Length:8611.273mil (7147.2mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PF9 Length:1184.87mil is not within 50mil tolerance of Length:8611.273mil (7376.403mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG0 Length:2006.217mil is not within 50mil tolerance of Length:8611.273mil (6555.056mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG1 Length:1717.375mil is not within 50mil tolerance of Length:8611.273mil (6843.898mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG10 Length:1703.356mil is not within 50mil tolerance of Length:8611.273mil (6857.917mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG11 Length:1918.679mil is not within 50mil tolerance of Length:8611.273mil (6642.594mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG12 Length:2683.771mil is not within 50mil tolerance of Length:8611.273mil (5877.502mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG14 Length:2227.017mil is not within 50mil tolerance of Length:8611.273mil (6334.256mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG15 Length:2226.927mil is not within 50mil tolerance of Length:8611.273mil (6334.346mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG2 Length:1500.916mil is not within 50mil tolerance of Length:8611.273mil (7060.357mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG3 Length:1293.193mil is not within 50mil tolerance of Length:8611.273mil (7268.079mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG4 Length:1322.273mil is not within 50mil tolerance of Length:8611.273mil (7238.999mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG5 Length:1401.358mil is not within 50mil tolerance of Length:8611.273mil (7159.915mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG6 Length:1503.621mil is not within 50mil tolerance of Length:8611.273mil (7057.652mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG7 Length:1253.295mil is not within 50mil tolerance of Length:8611.273mil (7307.977mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG8 Length:2245.214mil is not within 50mil tolerance of Length:8611.273mil (6316.059mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PG9 Length:1649.004mil is not within 50mil tolerance of Length:8611.273mil (6912.269mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PWM0 Length:1541.084mil is not within 50mil tolerance of Length:8611.273mil (7020.189mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PWM1 Length:1702.87mil is not within 50mil tolerance of Length:8611.273mil (6858.403mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PWM2 Length:1382.736mil is not within 50mil tolerance of Length:8611.273mil (7178.537mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PWM3 Length:1557.174mil is not within 50mil tolerance of Length:8611.273mil (7004.099mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PWM4 Length:2194.848mil is not within 50mil tolerance of Length:8611.273mil (6366.425mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PWM5 Length:2241.144mil is not within 50mil tolerance of Length:8611.273mil (6320.129mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PWM6 Length:2391.162mil is not within 50mil tolerance of Length:8611.273mil (6170.111mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net PWM7 Length:2586.908mil is not within 50mil tolerance of Length:8611.273mil (5974.365mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net SPI1_MISO Length:862.424mil is not within 50mil tolerance of Length:8611.273mil (7698.848mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net SPI1_MOSI Length:1208.053mil is not within 50mil tolerance of Length:8611.273mil (7353.22mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net SPI1_SCK Length:1215.505mil is not within 50mil tolerance of Length:8611.273mil (7345.768mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net SPI3_MISO Length:673.725mil is not within 50mil tolerance of Length:8611.273mil (7887.547mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net SPI3_MOSI Length:686.513mil is not within 50mil tolerance of Length:8611.273mil (7874.76mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net SPI3_NSS Length:762.184mil is not within 50mil tolerance of Length:8611.273mil (7799.089mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net SPI3_SCK Length:705.492mil is not within 50mil tolerance of Length:8611.273mil (7855.78mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net SWCLK Length:1610.994mil is not within 50mil tolerance of Length:8611.273mil (6950.279mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net SWDIO Length:1835.221mil is not within 50mil tolerance of Length:8611.273mil (6726.052mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net SWO Length:2543.368mil is not within 50mil tolerance of Length:8611.273mil (6017.905mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net UART_A_RX Length:1761.3mil is not within 50mil tolerance of Length:8611.273mil (6799.973mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net UART_A_TX Length:1506.546mil is not within 50mil tolerance of Length:8611.273mil (7054.727mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net UART_B_RX Length:1719.921mil is not within 50mil tolerance of Length:8611.273mil (6841.351mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net UART_B_TX Length:1560.565mil is not within 50mil tolerance of Length:8611.273mil (7000.708mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net USART1_RX Length:1930.588mil is not within 50mil tolerance of Length:8611.273mil (6630.685mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net USART1_TX Length:1885.883mil is not within 50mil tolerance of Length:8611.273mil (6675.39mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net USB_CONN_N Length:2366.914mil is not within 50mil tolerance of Length:8611.273mil (6194.359mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net USB_CONN_P Length:882.97mil is not within 50mil tolerance of Length:8611.273mil (7678.303mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net USB_N Length:3393.367mil is not within 50mil tolerance of Length:8611.273mil (5167.906mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net USB_P Length:4136.265mil is not within 50mil tolerance of Length:8611.273mil (4425.008mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net VBUS Length:550.894mil is not within 50mil tolerance of Length:8611.273mil (8010.379mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net VCAP1 Length:297.348mil is not within 50mil tolerance of Length:8611.273mil (8263.925mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net VCAP2 Length:198.215mil is not within 50mil tolerance of Length:8611.273mil (8363.058mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net VDDA Length:1314.429mil is not within 50mil tolerance of Length:8611.273mil (7246.844mil short) 
+   Violation between Matched Net Lengths: Between Net NRST And Net VREF+ Length:932.717mil is not within 50mil tolerance of Length:8611.273mil (7628.556mil short) 
+Rule Violations :136
+
+Processing Rule : Maximum Via Count Constraint (Limit=1000) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 216
+Waived Violations : 0
+Time Elapsed        : 00:00:01

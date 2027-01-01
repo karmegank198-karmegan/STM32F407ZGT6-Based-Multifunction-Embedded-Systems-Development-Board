@@ -1,0 +1,42 @@
+Change Component Footprint: Designator=J22 Old Footprint=FP-NRPN031PAEN-RC-MFG New Footprint=FP-TSW-103-22-G-S-MFG
+Change Component Comment : Designator=J22 Old Comment=NRPN031PAEN-RC New Comment=TSW-103-22-G-S
+Change Managed Component Library Link : Designator=J22 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=5CAD2A91-7C78-456D-AFFE-F13775982C94 New ItemGUID=CE821094-AAA4-4EC0-9C81-493AE0E99709 Old RevisionGUID=D6D1C946-92E6-4696-9469-D301DFBFAA07 New RevisionGUID=F331E494-6688-49EB-B179-DFB6B9C75BE3
+Change component parameters: Designator = "J22" ("J22"); Footprint = "FP-NRPN031PAEN-RC-MFG"; UniqueID = "\YEJKANXI" ("\YEJKANXI")
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "Bronze"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Plating"; Value = "Gold"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Depth"; Value = "2.54mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Gender"; Value = "Male"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Housing Color"; Value = "Black"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Housing Material"; Value = "Polyester"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = "7.62mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Current Rating"; Value = "7.6A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Voltage Rating (AC)"; Value = "550V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Contacts"; Value = "3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Orientation"; Value = "Straight"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pitch"; Value = "2.54mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "REACH SVHC"; Value = "No SVHC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet2 Member=Component C1 GRM155D80G225ME95D
+Added Member To Class: ClassName=Sheet2 Member=Component C2 GRM155D80G225ME95D
+Added Member To Class: ClassName=Sheet2 Member=Component C3 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C4 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C5 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C6 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C7 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C8 2.2uf
+Added Member To Class: ClassName=Sheet2 Member=Component C9 2.2uf
+Added Member To Class: ClassName=Sheet2 Member=Component C10 1uf
+Added Member To Class: ClassName=Sheet2 Member=Component C11 100nf
+Added Member To Class: ClassName=Sheet2 Member=Component C12 18pf
+Added Member To Class: ClassName=Sheet2 Member=Component D1 USBLC6-2SC6Y
+Added Member To Class: ClassName=Sheet2 Member=Component J1 S2B-XH-A(LF)(SN)
+Added Member To Class: ClassName=Sheet2 Member=Component J2 S2B-XH-A(LF)(SN)
+Added Member To Class: ClassName=Sheet2 Member=Component J3 S2B-XH-A(LF)(SN)
+Added Member To Class: ClassName=Sheet2 Member=Component J4 B4B-XH-A
+Added Member To Class: ClassName=Sheet2 Member=Component J5 B4B-XH-A
+Added Member To Class: ClassName=Sheet2 Member=Component J6 S2B-XH-A(LF)(SN)
+Added Member To Class: ClassName=Sheet2 Member=Component J7 S8B-XH-A-1(LF)(SN)
